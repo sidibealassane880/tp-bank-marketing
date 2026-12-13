@@ -1,0 +1,12 @@
+{
+  "source": "bank-full.csv",
+  "lignes_brutes": 45211,
+  "colonnes_brutes": 17,
+  "valeurs_manquantes_avant": 0,
+  "doublons_supprimes": 0,
+  "cibles_invalides_supprimees": 0,
+  "taux_souscription_pct": 11.7,
+  "lignes_propres": 45211,
+  "valeurs_manquantes_apres": 0,
+  "colonnes_propres": 17
+}

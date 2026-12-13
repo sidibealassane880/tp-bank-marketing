@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Divers
+*.log
+
+# Sujet et doublons du dataset
+bank-full_094603.csv
+TPE ML et Streamlit.pdf
+TP_ML_et_Streamlit_*.pdf

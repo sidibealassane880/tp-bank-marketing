@@ -1,0 +1,146 @@
+{
+  "genere_le": "2026-12-13T13:51:08+00:00",
+  "versions": {
+    "python": "3.13.5",
+    "pandas": "2.3.1",
+    "scikit-learn": "1.7.0",
+    "joblib": "1.5.1",
+    "plotly": "7.2.0",
+    "plateforme": "Windows-11-10.0.22000-SP0"
+  },
+  "donnees": {
+    "source": "bank-full.csv",
+    "lignes_brutes": 45211,
+    "colonnes_brutes": 17,
+    "valeurs_manquantes_avant": 0,
+    "doublons_supprimes": 0,
+    "cibles_invalides_supprimees": 0,
+    "taux_souscription_pct": 11.7,
+    "lignes_propres": 45211,
+    "valeurs_manquantes_apres": 0,
+    "colonnes_propres": 17
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true,
+    "n_total": 45211,
+    "n_train": 36168,
+    "n_test": 9043,
+    "taux_yes_train_pct": 11.7,
+    "taux_yes_test_pct": 11.7
+  },
+  "modeles": {
+    "logistic_regression": {
+      "nom": "Régression logistique",
+      "parametre": {
+        "C": 1.0
+      },
+      "metriques": {
+        "accuracy": 0.8829,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "matrice_confusion": [
+        [
+          7984,
+          1
+        ],
+        [
+          1058,
+          0
+        ]
+      ],
+      "validation_croisee": {
+        "plis": 5,
+        "f1_moyenne": 0.0009,
+        "f1_ecart_type": 0.0012,
+        "scores": [
+          0.0,
+          0.0024,
+          0.0,
+          0.0,
+          0.0024
+        ]
+      },
+      "duree_entrainement_s": 0.16,
+      "fichier": "models\\logistic_regression.joblib",
+      "entraine_le": "2026-12-13T13:50:15+00:00"
+    },
+    "decision_tree": {
+      "nom": "Arbre de décision",
+      "parametre": {
+        "max_depth": 5
+      },
+      "metriques": {
+        "accuracy": 0.8831,
+        "precision": 1.0,
+        "recall": 0.0009,
+        "f1": 0.0019
+      },
+      "matrice_confusion": [
+        [
+          7985,
+          0
+        ],
+        [
+          1057,
+          1
+        ]
+      ],
+      "validation_croisee": {
+        "plis": 5,
+        "f1_moyenne": 0.0151,
+        "f1_ecart_type": 0.0133,
+        "scores": [
+          0.0,
+          0.0344,
+          0.0273,
+          0.0094,
+          0.0047
+        ]
+      },
+      "duree_entrainement_s": 0.18,
+      "fichier": "models\\decision_tree.joblib",
+      "entraine_le": "2026-12-13T13:50:20+00:00"
+    },
+    "random_forest": {
+      "nom": "Forêt aléatoire",
+      "parametre": {
+        "n_estimators": 100
+      },
+      "metriques": {
+        "accuracy": 0.876,
+        "precision": 0.4489,
+        "recall": 0.2618,
+        "f1": 0.3307
+      },
+      "matrice_confusion": [
+        [
+          7645,
+          340
+        ],
+        [
+          781,
+          277
+        ]
+      ],
+      "validation_croisee": {
+        "plis": 5,
+        "f1_moyenne": 0.299,
+        "f1_ecart_type": 0.0184,
+        "scores": [
+          0.3299,
+          0.2844,
+          0.3104,
+          0.2859,
+          0.2842
+        ]
+      },
+      "duree_entrainement_s": 9.23,
+      "fichier": "models\\random_forest.joblib",
+      "entraine_le": "2026-12-13T13:50:32+00:00"
+    }
+  }
+}
